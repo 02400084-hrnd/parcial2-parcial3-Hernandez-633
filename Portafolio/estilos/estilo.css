@@ -1,0 +1,150 @@
+*{
+
+	padding:0;
+	margin:0;
+	box-sizing: border-box;
+	font-family:Arial, sans-serif;
+}
+
+
+body{
+
+background-color: #e26ab6;
+display:flex;
+justify-content: center;
+align-items:center;
+min-height: 100vh;
+}
+
+
+
+.contenedor .foto{
+
+	border-radius: 100%;
+}
+
+.contenedor{
+
+width: 70%;
+text-align: center;
+padding: 20px;
+background-color:#f0f0f0;
+
+}
+
+
+
+.foto{
+
+width:220px;
+height: 220px;
+background-color:black;
+border radius:50%;
+margin:0 auto 20px;
+
+}
+
+h1{
+
+font-size:60px;
+font-weight: normal;
+}
+
+.usuario{
+
+color:gray;
+font-size: 30px;
+margin-top: 10px;
+}
+
+.redes{
+display:flex;
+justify-content: center;
+gap: 20px;
+margin: 40px 0;
+}
+
+.icono{
+
+width:60px;
+height: 60px;
+background-color: black;
+margin:0;
+}
+
+.redes icono{
+
+	color:white;
+}
+
+.icono a:hover{
+
+	color:white;
+}
+
+h2{
+
+	margin:40px 0 20px;
+	font-size: 40px;
+}
+
+.practicas{
+
+display:flex;
+justify-content: center;
+gap: 26px;
+flex-wrap: wrap;
+}
+
+.practicas button{
+
+width:140px;
+height:60px;
+background-color:black ;
+color:white;
+border-radius: 5px;
+border:none;
+font-size:28px;
+font-weight: bold;
+cursor:pointer;
+
+}
+
+.practicas button:hover{
+
+transform: scale(1.05);
+color:gray;
+	
+}
+
+
+ button a:hover{
+
+ 	color:gray;
+ }
+
+
+
+.foto img{
+
+	width: 100%;
+	height: 100%;
+	border-radius: 100%;
+}
+
+.redes a{
+
+	font-size:50px;
+
+}
+
+.icono i{
+
+	color:white;
+}
+
+.practicas a{
+
+color:white;
+
+}
